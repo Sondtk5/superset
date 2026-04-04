@@ -1,0 +1,9 @@
+# Docker volumes / database data
+superset_clean_db_data/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
